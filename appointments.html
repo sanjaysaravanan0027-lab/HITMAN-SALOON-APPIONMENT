@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments - HITMAN SALOON</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>HITMAN SALOON</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="booking.html">Book Appointment</a></li>
+                    <li><a href="appointments.html" class="active">My Appointments</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="appointments-section">
+            <div class="container">
+                <h2 class="section-title">My Appointments</h2>
+                
+                <div class="filter-controls">
+                    <div class="form-group">
+                        <label for="filterService">Filter by Service:</label>
+                        <select id="filterService">
+                            <option value="">All Services</option>
+                            <option value="Haircut">Haircut</option>
+                            <option value="Shave (Normal)">Shave (Normal)</option>
+                            <option value="Shave (Foam)">Shave (Foam)</option>
+                            <option value="Trimming">Trimming</option>
+                            <option value="Facial">Facial</option>
+                            <option value="Oil Massage">Oil Massage</option>
+                            <option value="Setting">Setting</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="filterDate">Filter by Date:</label>
+                        <input type="date" id="filterDate">
+                    </div>
+                    <button id="clearFilters" class="btn-secondary">Clear Filters</button>
+                </div>
+
+                <div id="appointmentsList" class="appointments-list">
+                    <p class="no-appointments">No appointments found. <a href="booking.html">Book your first appointment</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 HITMAN SALOON. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/appointments.js"></script>
+</body>
+</html>
